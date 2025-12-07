@@ -1,26 +1,36 @@
 
-var fila1 = "Juan";
-var fila2 = "Maria";
-var fila3 = "Julia";
-var fila4 = "Pedro";
+let tabla = [
+    ["Juan", 20],
+    ["Maria", 25],
+    ["Juliana", 22],
+    ["Carlos", 30]
+];
 
+function filterTable(texto) {
+    let dato = texto.toLowerCase();      
+    let resultados = [];                 
 
-var filtro = "ju";  
+     
+    for (let i = 0; i < tabla.length; i++) {
+        let fila = tabla[i];
 
-filtro = filtro.toLowerCase();
-var i;
-for (i = 1; i <= 4; i++) {
-    var dato;
-    if (i === 1) dato = fila1;
-    if (i === 2) dato = fila2;
-    if (i === 3) dato = fila3;
-    if (i === 4) dato = fila4;
-    dato = dato.toLowerCase();
-    var posicion = dato.indexOf(filtro);
-    if (posicion !== -1) {
-        console.log("Coincide:", dato);
+        let contenido = (fila[0] + " " + fila[1]).toLowerCase();
+
+        if (contenido.includes(dato)) {
+            resultados.push(fila); 
+        }
     }
+
+    
+    console.log("Filtro: " + texto);
+    console.log(resultados);
+    console.log("-----------------------");
 }
+
+filterTable("J");     
+filterTable("Ju");   
+filterTable("ma");    
+  
 
 
 

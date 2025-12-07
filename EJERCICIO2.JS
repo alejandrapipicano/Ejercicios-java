@@ -1,13 +1,4 @@
-let lista = [1,5,2,4,6,7];
+let number = [1,5,2,4,6,];
+let aleatorio = number.sort(()=> Math.random()-0.5);
 
-
-//Aleatoriamente alterno los valores al compararlos
-
-
-lista.sort((a,b)=>Math.random()>=0.5?-1:1);
-
-
-//Ver el resultado
-
-
-console.log(lista);
+console.log(aleatorio);  
